@@ -1,0 +1,8 @@
+streamlit
+huggingface_hub>=0.26.0
+sentence-transformers>=3.0.0
+faiss-cpu
+pypdf
+python-dotenv
+langchain-community
+langchain-text-splitters
